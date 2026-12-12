@@ -1,7 +1,7 @@
 /* Manual Visual do Gerente de Posto: link do checkout (Hotmart). Para trocar, edite só a linha "BASE" abaixo.
    Os parâmetros de UTM da URL da página são acrescentados ao link pelos botões. */
 (function () {
-  var BASE = 'https://pay.hotmart.com/Y108764078F?off=j38xzn8z&checkoutMode=10'; // trocar pelo link da oferta da Hotmart
+  var BASE = 'https://ggcheckout.app/checkout/v2/rPrxqSV0IbtAVfrgGhkMwf'; // trocar pelo link da oferta da Hotmart
 
   /* Correção do rastreio (08/11/2026). O botão da página regravava o link no clique a partir
      de SOBRA_CHECKOUT.principal e apagava o sck/xcod que a UTMify tinha colocado. Agora:
